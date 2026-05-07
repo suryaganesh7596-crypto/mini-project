@@ -1,0 +1,183 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg,#0f172a,#020617,#111827);
+    min-height:100vh;
+    overflow-x:hidden;
+    color:white;
+}
+
+/* Animated Background */
+body::before{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background:#38bdf8;
+    border-radius:50%;
+    top:-200px;
+    left:-150px;
+    filter:blur(180px);
+    opacity:0.4;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:400px;
+    height:400px;
+    background:#8b5cf6;
+    border-radius:50%;
+    bottom:-150px;
+    right:-100px;
+    filter:blur(180px);
+    opacity:0.4;
+}
+
+/* Sidebar */
+.sidebar{
+    position:fixed;
+    width:240px;
+    height:100%;
+    background:rgba(255,255,255,0.05);
+    backdrop-filter:blur(15px);
+    border-right:1px solid rgba(255,255,255,0.1);
+    padding:20px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+    color:#38bdf8;
+    margin-bottom:40px;
+}
+
+.sidebar a{
+    display:block;
+    color:white;
+    text-decoration:none;
+    padding:14px;
+    margin:12px 0;
+    border-radius:12px;
+    transition:0.4s;
+}
+
+.sidebar a:hover{
+    background:linear-gradient(45deg,#38bdf8,#8b5cf6);
+    transform:translateX(5px);
+}
+
+/* Main */
+.main{
+    margin-left:260px;
+    padding:30px;
+}
+
+/* Glass Cards */
+.card-box{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,0.1);
+    border-radius:20px;
+    padding:25px;
+    transition:0.4s;
+    box-shadow:0 8px 32px rgba(0,0,0,0.3);
+}
+
+.card-box:hover{
+    transform:translateY(-8px);
+}
+
+/* Dashboard Cards */
+.stats{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:30px;
+}
+
+/* Inputs */
+input,textarea{
+    width:100%;
+    padding:14px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    margin-top:15px;
+    background:rgba(255,255,255,0.08);
+    color:white;
+}
+
+/* Buttons */
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    margin-top:20px;
+    background:linear-gradient(45deg,#38bdf8,#8b5cf6);
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.4s;
+}
+
+button:hover{
+    transform:scale(1.03);
+    box-shadow:0 0 20px rgba(56,189,248,0.5);
+}
+
+/* Tables */
+table{
+    width:100%;
+    margin-top:20px;
+    border-collapse:collapse;
+    overflow:hidden;
+    border-radius:15px;
+}
+
+th{
+    background:#38bdf8;
+    color:black;
+}
+
+th,td{
+    padding:15px;
+    text-align:center;
+    background:rgba(255,255,255,0.05);
+}
+
+/* Result */
+.safe{
+    color:#4ade80;
+    font-size:28px;
+    font-weight:bold;
+}
+
+.phishing{
+    color:#f87171;
+    font-size:28px;
+    font-weight:bold;
+}
+
+/* Progress */
+.progress{
+    background:#1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress-bar{
+    background:linear-gradient(45deg,#38bdf8,#8b5cf6);
+    padding:12px;
+    text-align:center;
+    color:white;
+}
